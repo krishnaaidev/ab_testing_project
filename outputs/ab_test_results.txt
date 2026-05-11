@@ -1,0 +1,19 @@
+
+======================================================================
+A/B TESTING RESULTS – WEBSITE TRAFFIC
+======================================================================
+CONVERSION (binary) 
+  Group A: 10.00% , Group B: 11.20%
+  Z = -0.8717, p = 0.383397
+  95% CI diff: [-0.0391, 0.0151]
+  Conclusion: NOT significant
+
+SESSION DURATION (continuous)
+  Group A: 120.4 sec , Group B: 130.1 sec
+  t = -7.2106, p = 7.872504e-13
+  95% CI diff: [7.07, 12.29] sec
+  Conclusion: Significant
+
+Plots saved to outputs/ folder.
+Full report: outputs/ab_test_report.md
+======================================================================
